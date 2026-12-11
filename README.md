@@ -13,6 +13,10 @@ Can an AI analyst give reliable insights from a small dataset, and know where th
 
 Python, Jupyter Notebook, Google Colab, AI-assisted analysis
 
+## Setup
+
+Install libraries with `pip install -r requirements.txt`. The AI agent cells need your own OpenAI key set as the `OPENAI_API_KEY` environment variable. Never paste a key into the notebook.
+
 ## Files
 
 - `Seattle_housing_project_final_notebook.ipynb` is the full analysis
